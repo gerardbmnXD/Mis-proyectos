@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivia Hanako-kun UwU</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1 class="tbhk">🌙 Trivia Jibaku Shounen Hanako-kun 🌙</h1>
+    <p class="tbhk">Demuestra cuánto sabes del anime respondiendo estas 10 preguntas </p>
+  </header>
+
+  <main>
+    <form id="triviaForm">
+      <!-- Pregunta 1 -->
+      <div class="pregunta">
+        <p>1) ¿Cómo se llama el espíritu protagonista del anime?</p>
+        <img src="imagenes/hanako.jpg" alt="Hanako" class="img-pregunta">
+        <input type="text" id="q1" placeholder="Escribe aquí...">
+      </div>
+
+      <!-- Pregunta 2 -->
+      <div class="pregunta">
+        <p>2) ¿Cuál es el apellido de Nene?</p>
+        <img src="imagenes/nene.jpg" alt="Nene" class="img-pregunta">
+        <input type="text" id="q2" placeholder="Escribe aquí...">
+      </div>
+
+      <!-- Pregunta 3 -->
+      <div class="pregunta">
+        <p>3) ¿Cuál es el color del cabello de Kou Minamoto?</p>
+        <img src="imagenes/kou.jpg" alt="Kou" class="img-pregunta">
+        <label><input type="radio" name="q3" value="negro"> Negro</label><br>
+        <label><input type="radio" name="q3" value="rubio"> Rubio</label><br>
+        <label><input type="radio" name="q3" value="rojo"> Rojo</label><br>
+        <label><input type="radio" name="q3" value="cafe"> Castaño</label>
+      </div>
+
+      <!-- Pregunta 4 -->
+      <div class="pregunta">
+        <p>4) ¿Cómo se llama el hermano gemelo de Hanako?</p>
+        <img src="imagenes/tsukasa.jpg" alt="Tsukasa" class="img-pregunta">
+        <label><input type="radio" name="q4" value="kou"> Kou</label><br>
+        <label><input type="radio" name="q4" value="tsukasa"> Tsukasa</label><br>
+        <label><input type="radio" name="q4" value="mitsuba"> Mitsuba</label><br>
+        <label><input type="radio" name="q4" value="amane"> Amane</label>
+      </div>
+
+      <!-- Pregunta 5 -->
+      <div class="pregunta">
+        <p>5) ¿Qué número de Misterio Escolar es Hanako-kun?</p>
+        <img src="imagenes/hanako_2.jpg" alt="Misterio N7" class="img-pregunta">
+        <select id="q5">
+          <option value="">Selecciona...</option>
+          <option value="1">Misterio N°1</option>
+          <option value="3">Misterio N°3</option>
+          <option value="7">Misterio N°7</option>
+          <option value="5">Misterio N°5</option>
+        </select>
+      </div>
+
+      <!-- Pregunta 6 -->
+      <div class="pregunta">
+        <p>6) ¿Qué animal es Yako, el Misterio N°2?</p>
+        <img src="imagenes/yako.jpg" alt="Yako" class="img-pregunta">
+        <select id="q6">
+          <option value="">Selecciona...</option>
+          <option value="conejo">Conejo</option>
+          <option value="zorro">Zorro</option>
+          <option value="gato">Gato</option>
+          <option value="cuervo">Cuervo</option>
+        </select>
+      </div>
+
+      <!-- Pregunta 7 -->
+      <div class="pregunta">
+        <p>7) ¿Cómo se llama el espíritu que era compañero de Kou y terminó siendo un Misterio?</p>
+        <img src="imagenes/mitsuba.jpg" alt="Mitsuba" class="img-pregunta">
+        <input type="text" id="q7" placeholder="Escribe aquí...">
+      </div>
+
+      <!-- Pregunta 8 -->
+      <div class="pregunta">
+        <p>8) ¿Qué objeto mágico une a Nene con Hanako?</p>
+        <img src="imagenes/lazo.jpg" alt="Lazo mágico" class="img-pregunta">
+        <input type="text" id="q8" placeholder="Escribe aquí...">
+      </div>
+
+      <!-- Pregunta 9 -->
+      <div class="pregunta">
+        <p>9) ¿Dónde suele aparecer Hanako cuando lo invocan?</p>
+        <img src="imagenes/hanako_3.jpg" alt="Baño de chicas" class="img-pregunta">
+        <input type="text" id="q9" placeholder="Escribe aquí...">
+      </div>
+
+      <!-- Pregunta 10 -->
+      <div class="pregunta">
+        <p>10) ¿Con que fruta/vegetal/hortaliza molestan durante el transcurso de la serie a Nene?</p>
+        <img src="imagenes/nene_2.jpg" alt="Rábano" class="img-pregunta">
+        <input type="text" id="q10" placeholder="Escribe aquí...">
+      </div>
+
+      <button type="button" onclick="verificar()">Enviar Respuestas</button>
+    </form>
+
+    <div id="resultado"></div>
+    <div id="cronometro">⏱ Tiempo: <span id="tiempo">0</span> segundos</div>
+  </main>
+
+  <footer>
+    <p>🌸 Trivia Hanako-kun UwU 🌸</p>
+  </footer>
+
+  
+  <!-- 🌙 Modal UwU -->
+<div id="modalGanaste" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar">&times;</span>
+    <h2>¡Felicidades UwU! 🎉</h2>
+    <img src="imagenes/MITSUBAPET.gif">
+    <p>Has respondido todo perfecto ✨🌸</p>
+  </div>
+</div>
+
+  <script src="evento.js"></script>
+</body>
+</html>
