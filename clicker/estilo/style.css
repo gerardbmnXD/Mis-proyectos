@@ -1,0 +1,213 @@
+body {
+  background-color: #ffe8f3;
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #ff66a3;
+  text-shadow: 2px 2px #fff;
+  margin-bottom: 20px;
+}
+
+
+/* 💖 Contenedor principal */
+#gameContainer {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* 🐾 Ventanas del juego */
+#clickerWindow, #shopWindow, #leaderboardWindow {
+  background-color: #fff0f5;
+  border: 2px solid #ff99cc;
+  border-radius: 10px;
+  padding: 25px;
+  flex: 1;
+  min-width: 280px;
+  max-width: 350px;
+  text-align: center;
+  box-shadow: 3px 3px 0px #ffb6d9;
+}
+
+
+#cat {
+  width: 200px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+#cat.clicked {
+  transform: scale(1.1);
+  filter: brightness(1.5);
+}
+
+#counter {
+  font-size: 2em;
+  margin: 20px;
+  color: #ff3399;
+}
+
+#cps {
+  font-size: 1.5em;
+  color: #ff66cc;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px #fff;
+}
+
+/* 🌸 BOTONES DE LA TIENDA KAWAII 🌸 */
+#upgrades button {
+  background: linear-gradient(145deg, #fff0f5, #ffe0f0);
+  border: 3px solid #ff99cc;
+  border-radius: 15px;
+  padding: 12px 20px;
+  margin: 10px auto;
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1em;
+  color: #ff3399;
+  cursor: pointer;
+  box-shadow: 3px 3px 0px #ffb6d9;
+  transition: all 0.2s ease;
+  font-family: 'Comic Sans MS', cursive;
+}
+
+#upgrades button:hover {
+  background: linear-gradient(145deg, #ffd9ec, #fff0f5);
+  transform: scale(1.03);
+  box-shadow: 5px 5px 0px #ff8ec7;
+}
+
+#upgrades button:active {
+  transform: scale(0.98);
+  box-shadow: 1px 1px 0px #ffb6d9;
+}
+
+#upgrades button.disabled {
+  opacity: 0.6;
+  filter: grayscale(0.4);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Texto dentro de los botones */
+.upgIcon {
+  font-size: 1.4em;
+}
+
+.upgName {
+  flex: 1;
+  text-align: left;
+  font-weight: bold;
+  color: #ff66a3;
+  text-shadow: 1px 1px #fff;
+  text-transform: capitalize;
+}
+
+.upgCost {
+  flex: 0.5;
+  text-align: center;
+  color: #ff1493;
+  font-weight: bold;
+}
+
+.upgCount {
+  flex: 0.5;
+  text-align: right;
+  color: #ff69b4;
+  font-weight: bold;
+}
+
+/* Partículas y texto flotante */
+.floatingText {
+  position: absolute;
+  color: #ff3399;
+  font-weight: bold;
+  font-size: 20px;
+  pointer-events: none;
+  animation: floatUp 1s ease-out forwards;
+}
+
+/* 🏆 Leaderboard Gatuno 🏆 */
+#leaderboardWindow {
+  flex: 1;
+  background-color: #fff0f5;
+  border: 2px solid #ff99cc;
+  border-radius: 10px;
+  padding: 25px;
+  max-height: 750px;
+  overflow-y: auto;
+}
+
+.leaderboardItem:nth-child(1) .rank::after {
+  content: " 👑";
+}
+.leaderboardItem:nth-child(1) {
+  background: linear-gradient(145deg, #fffbe6, #ffe8a3);
+}
+
+.leaderboardItem:nth-child(2) {
+  background: linear-gradient(145deg, #e8e8e8, #f5f5f5);
+}
+
+.leaderboardItem:nth-child(3) {
+  background: linear-gradient(145deg, #ffd9b3, #ffe0cc);
+}
+
+#leaderboardWindow h2 {
+  color: #ff66a3;
+  text-shadow: 1px 1px #fff;
+  margin-bottom: 15px;
+}
+
+.leaderboardItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(145deg, #fff0f5, #ffe0f0);
+  border: 2px solid #ff99cc;
+  border-radius: 12px;
+  padding: 8px 15px;
+  margin: 8px 0;
+  box-shadow: 2px 2px 0px #ffb6d9;
+  font-family: 'Comic Sans MS', cursive;
+  transition: transform 0.2s ease;
+}
+
+.leaderboardItem:hover {
+  transform: scale(1.03);
+  background: linear-gradient(145deg, #ffd9ec, #fff0f5);
+  box-shadow: 3px 3px 0px #ff8ec7;
+}
+
+.rank {
+  font-weight: bold;
+  color: #ff1493;
+}
+
+.leaderName {
+  flex: 1;
+  text-align: left;
+  color: #ff66a3;
+  text-transform: capitalize;
+}
+
+.leaderScore {
+  text-align: right;
+  font-weight: bold;
+  color: #ff3399;
+}
+
+@keyframes floatUp {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-60px) scale(1.5); }
+}
